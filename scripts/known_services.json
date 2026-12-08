@@ -20,7 +20,6 @@
         {"name":"Nemetext","type":"git","url":"https://github.com/JamieNemeth/nemetext.git","path":"Nemetext"},
         {"name":"Oracle","type":"git","url":"https://github.com/BrettRogersUK/oracle-teletext-recreation.git","path":"Oracle"},
         {"name":"SPARK","type":"git","url":"https://github.com/ZXGuesser/spark-teletext.git","path":"SPARK"},
-        {"name":"Teefax","type":"svn","url":"http://teastop.plus.com/svn/teletext/","path":"Teefax"},
         {"name":"Webfax","type":"group","services":[
             {"name":"Webfax 1","type":"git","url":"https://github.com/Webfax-Teletext/Webfax-Teletext.git","path":"Webfax1"},
             {"name":"Webfax 2","type":"git","url":"https://github.com/Webfax-Teletext/Webfax2-Teletext.git","path":"Webfax2"}
