@@ -19,7 +19,7 @@
         {"name":"HBN1","type":"svn","url":"https://feeds.bmn-online.nl/svn/teletext/hbn1/","path":"HBN1"},
         {"name":"Nemetext","type":"git","url":"https://github.com/JamieNemeth/nemetext.git","path":"Nemetext"},
         {"name":"Oracle","type":"git","url":"https://github.com/BrettRogersUK/oracle-teletext-recreation.git","path":"Oracle"},
-        {"name":"SPARK","type":"git","url":"https://github.com/ZXGuesser/spark-teletext.git","path":"SPARK"},
+        {"name":"SPARK","type":"git","url":"https://github.com/spark-teletext/spark-teletext.git","path":"SPARK"},
         {"name":"Webfax","type":"group","services":[
             {"name":"Webfax 1","type":"git","url":"https://github.com/Webfax-Teletext/Webfax-Teletext.git","path":"Webfax1"},
             {"name":"Webfax 2","type":"git","url":"https://github.com/Webfax-Teletext/Webfax2-Teletext.git","path":"Webfax2"}
