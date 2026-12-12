@@ -4,7 +4,7 @@ The VBIT2 control interface is a TCP socket server for the insertion of data bro
 
 *This document describes version 1.2.0 of the interface API.*
 
-The server supports up to five simultaneous connections, and uses a variable length binary message format.
+The server supports multiple simultaneous connections, and uses a variable length binary message format.
 Clients send commands to the server, which will return a response containing an error/status code, and any data requested by the client.
 
 The first byte of every command/response is a message length byte. This is the total length of the message including the message length byte.
