@@ -286,8 +286,11 @@ def mainMenu():
         options = [("I","Install service")]
         
         if config.getInstalledServices():
-            options += [("S","Select service"), ("R","Remove service"), ("O","Options"), ("U","Update VBIT2")]
+            options += [("S","Select service"), ("R","Remove service"), ("O","Options")]
         
+        options += [("U","Update VBIT2")]
+        
+        if config.getInstalledServices():
             if subprocess.run(["systemctl", "--user", "is-active", "vbit2.service"], capture_output=True, text=True).stdout == "active\n":
                 options += [("V","Stop VBIT2")]
                 command = "stop"
